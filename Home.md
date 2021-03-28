@@ -12,8 +12,8 @@ The construction of the structure is done from the macro `new_String`:
 #define new_String(var, str)
 ```
 
-- _var_ : (required) Defines the name of the variable where the structure will be defined.
-- _str_ : (required) Initial text to be assigned to the variable.
+- `var`: (required) Defines the name of the variable where the structure will be defined.
+- `str`: (required) Initial text to be assigned to the variable.
 
 It is not necessary to define the type of the variable. The macro `new_String` will define the type of the variable as being `NewTextObject`, the difference given by the macro `CTEXT_MAIN_TYPE`.
 
@@ -39,7 +39,7 @@ Tool to define a new value for the String.
 char * set(char *str);
 ```
 
-- _str_ : (required) String to be defined.
+- `str`: (required) String to be defined.
 
 Returns a pointer to the defined String.
 
@@ -78,7 +78,7 @@ Tool that adds the informed value to the defined String, joining them.
 char * add(char *str);
 ```
 
-- _str_ : (required) String to be added to the end of the current value.
+- `str`: (required) String to be added to the end of the current value.
 
 Returns a pointer to the new string.
 
@@ -111,7 +111,7 @@ Tool to define a new String value from standard input.
 int read(char *msg);
 ```
 
-- _msg_ : (required) Explanatory message to be displayed on standard output when receiving the new value.
+- `msg`: (required) Explanatory message to be displayed on standard output when receiving the new value.
 
 Returns 0 if no problems were found.
 
@@ -131,7 +131,7 @@ Tool to write the value of the String in the specified text file.
 int fwrite(char *file);
 ```
 
-- _file_ : (required) Path of the text file.
+- `file`: (required) Path of the text file.
 
 Returns 0 if no problems were found.
 
@@ -152,7 +152,7 @@ Tool that defines the value of the String from the contents of a text file.
 int fread(char *file);
 ```
 
-- _file_ : (required) Path of the text file.
+- `file`: (required) Path of the text file.
 
 Returns 0 if no problems were found.
 
