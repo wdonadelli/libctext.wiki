@@ -87,7 +87,7 @@ myString.set("My text");
 myString.add(" is beautiful!");
 ```
 
-_The new value of the String went from "My text" to "My text is beautiful!"._
+_The new value of the String went from `"My text"` to `"My text is beautiful!"`._
 
 <!--.........................................................................-->
 
@@ -119,7 +119,7 @@ Returns 0 if no problems were found.
 myString.read("Enter a new String: ");
 ```
 
-_The phrase "Enter a new String:" will be displayed on standard output and will wait for user input._
+_The phrase `"Enter a new String:"` will be displayed on standard output and will wait for user input._
 
 <!--.........................................................................-->
 
@@ -140,7 +140,7 @@ myString.set("Hello...");
 myString.fwrite("myFile.txt");
 ```
 
-_The contents of the text file "myFile.txt" will be set to the value "Hello..."._ 
+_The contents of the text file `"myFile.txt"` will be set to the value `"Hello..."`._ 
 
 <!--.........................................................................-->
 
@@ -160,7 +160,7 @@ Returns 0 if no problems were found.
 myString.fread("myFile.txt");
 ```
 
-_The value of the String was defined with the textual content of the file "myFile.txt"._
+_The value of the String was defined with the textual content of the file `"myFile.txt"`._
 
 
 <!--.........................................................................-->
@@ -180,7 +180,7 @@ myString.set("  My    New   Text   ");
 myString.ltrim();
 ```
 
-_Change the String from "  My    New   Text   " to "My    New   Text   "._
+_Change the String from `"  My    New   Text   "` to `"My    New   Text   "`._
 
 <!--.........................................................................-->
 
@@ -199,7 +199,7 @@ myString.set("  My    New   Text   ");
 myString.rtrim();
 ```
 
-_Change the String from "  My    New   Text   " to "  My    New   Text"._
+_Change the String from `"  My    New   Text   "` to `"  My    New   Text"`._
 
 <!--.........................................................................-->
 
@@ -218,7 +218,7 @@ myString.set("  My    New   Text   ");
 myString.trim();
 ```
 
-_Change the String from "  My    New   Text   " to "My    New   Text"._
+_Change the String from `"  My    New   Text   "` to `"My    New   Text"`._
 
 <!--.........................................................................-->
 
@@ -237,7 +237,7 @@ myString.set("  My    New   Text   ");
 myString.clear();
 ```
 
-_Change the String from "  My    New   Text   " to "My New Text"._
+_Change the String from `"  My    New   Text   "` to `"My New Text"`._
 
 <!--.........................................................................-->
 
@@ -280,7 +280,7 @@ myString.set("my TEXT!")
 myString.title();
 ```
 
-_Converts the string "my TEXT!" to "My Text!"._
+_Converts the string `"my TEXT!"` to `"My Text!"`._
 
 
 
