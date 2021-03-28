@@ -4,7 +4,7 @@
 
 The present tool was built from the existing libraries in the C language: `stdio`, `stdlib`, `string` and `ctype`. Therefore, its limitations can affect the functioning of the library.
 
-## The builder
+## The Builder
 
 The construction of the structure is done from the macro `new_String`:
 
@@ -47,7 +47,7 @@ Returns a pointer to the defined String.
 myString.set("My new text");
 ```
 
-_"My new text" was defined as the new string value._
+_`"My new text"` was defined as the new string value._
 
 
 <!--.........................................................................-->
