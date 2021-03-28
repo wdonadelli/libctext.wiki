@@ -270,7 +270,7 @@ Returns a pointer to the String after handling it.
 Tool that converts characters to lowercase, leaving only the first letter of each word in uppercase. (may have limitations).
 
 ```c
-char * upper(void);
+char * title(void);
 ```
 
 Returns a pointer to the String after handling it.
