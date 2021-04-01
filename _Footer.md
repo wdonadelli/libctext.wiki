@@ -4,10 +4,10 @@
 
 #### Versions
 
-**v0.0.0 (2021-04-04):**
+`v0.0.0 (2021-04-04)`:
 
-Initial release.
+- Initial release.
 
-### Authors
+#### Authors
 
 - Willian Donadelli (<wdonadelli@gmail.com>)
