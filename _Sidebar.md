@@ -1,7 +1,7 @@
 # Menu
 
-- [Home](#)
-- [Builder](#Builder)
+- [Home](#text-manipulation-library---ctext)
+- [Builder](##the-builder)
 - [set](#set)
 - [get](#get)
 - [add](#add)
