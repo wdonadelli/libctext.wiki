@@ -183,7 +183,7 @@ myString.set("  My    New   Text   ");
 myString.ltrim();
 ```
 
-_Change the String from `"  My    New   Text   "` to `"My    New   Text   "`._
+_Change the String from `"\ \ My\ \ \ \ New\ \ \ Text\ \ \ "` to `"My    New   Text   "`._
 
 <!--.........................................................................-->
 
