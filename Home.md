@@ -2,6 +2,9 @@
 
 ** cText ** is a library written in C language with a focus on text manipulation (strings) using methods whose use is similar to object-oriented programming using structures.
 
+- [libctext.h](https://wdonadelli.github.io/libctext/libctext.h)
+- [libctext.c](https://wdonadelli.github.io/libctext/libctext.c)
+
 The present tool was built from the existing libraries in the C language: `stdio`, `stdlib`, `string` and `ctype`. Therefore, its limitations can affect the functioning of the library.
 
 ## The Builder
@@ -365,39 +368,3 @@ myString.index("ll", "LL");
 
 _It will return 0 and the new String value will be `"HeLLo..."`._ 
 
-<!--.........................................................................-->
-
-## Additional Notes
-
-<!--.........................................................................-->
-
-### Source Code
-
-- [libctext.h](https://wdonadelli.github.io/libctext/libctext.h)
-- [libctext.c](https://wdonadelli.github.io/libctext/libctext.c)
-
-<!--.........................................................................-->
-
-### Compilation (GCC) 
-
-To compile the source code it is necessary to use the `-l sqlite3` flag.
-
-```sh
-gcc -c libctext.c
-```
-
-<!--.........................................................................-->
-
-### Versions
-
-<!--.........................................................................-->
-
-### v0.0.0 (2021-04-04)
-
-- Initial release.
-
-<!--.........................................................................-->
-
-### Authors
-
-- Willian Donadelli (<wdonadelli@gmail.com>)
