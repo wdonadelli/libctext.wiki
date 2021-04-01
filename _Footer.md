@@ -4,9 +4,7 @@
 
 #### Versions
 
-`v0.0.0 (2021-04-04)`:
-
-- Initial release.
+- `v0.0.0 : 2021-04-04` (Initial release)
 
 #### Authors
 
