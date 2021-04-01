@@ -12,6 +12,7 @@ The present tool was built from the existing libraries in the C language: `stdio
 The construction of the structure is done from the macro `new_String`:
 
 ```c
+#Example
 #define new_String(var, str)
 ```
 
@@ -21,6 +22,7 @@ The construction of the structure is done from the macro `new_String`:
 It is not necessary to define the type of the variable. The macro `new_String` will define the type of the variable as being `NewTextObject`, the difference given by the macro `CTEXT_MAIN_TYPE`.
 
 ```c
+#Example
 new_String(myString, "My initial text!");
 ```
 
@@ -39,6 +41,7 @@ The structure has methods that encompass definition, obtaining, manipulation, re
 Tool to define a new value for the String.
 
 ```c
+#Example
 char * set(char *str);
 ```
 
@@ -47,6 +50,7 @@ char * set(char *str);
 Returns a pointer to the defined String.
 
 ```c
+#Example
 myString.set("My new text");
 ```
 
@@ -60,12 +64,14 @@ _`"My new text"` was defined as the new string value._
 Tool that gets the pointer to the defined String.
 
 ```c
+#Example
 char * get(void);
 ```
 
 Returns a pointer to the defined String.
 
 ```c
+#Example
 printf(">> %s <<\n", myString.get());
 ```
 
@@ -78,6 +84,7 @@ _The String pointer was passed to the printf function._
 Tool that adds the informed value to the defined String, joining them.
 
 ```c
+#Example
 char * add(char *str);
 ```
 
@@ -86,6 +93,7 @@ char * add(char *str);
 Returns a pointer to the new string.
 
 ```c
+#Example
 myString.set("My text");
 myString.add(" is beautiful!");
 ```
@@ -99,6 +107,7 @@ _The new value of the String went from `"My text"` to `"My text is beautiful!"`.
 Tool to print (with line break) the value of the String in standard output (screen).
 
 ```c
+#Example
 int write(void);
 ```
 
@@ -111,6 +120,7 @@ Returns 0 if no problems were found.
 Tool to define a new String value from standard input.
 
 ```c
+#Example
 int read(char *msg);
 ```
 
@@ -119,6 +129,7 @@ int read(char *msg);
 Returns 0 if no problems were found.
 
 ```c
+#Example
 myString.read("Enter a new String: ");
 ```
 
@@ -131,6 +142,7 @@ _The phrase `"Enter a new String:"` will be displayed on standard output and wil
 Tool to write the value of the String in the specified text file.
 
 ```c
+#Example
 int fwrite(char *file);
 ```
 
@@ -139,6 +151,7 @@ int fwrite(char *file);
 Returns 0 if no problems were found.
 
 ```c
+#Example
 myString.set("Hello...");
 myString.fwrite("myFile.txt");
 ```
@@ -152,6 +165,7 @@ _The contents of the text file `"myFile.txt"` will be set to the value `"Hello..
 Tool that defines the value of the String from the contents of a text file.
 
 ```c
+#Example
 int fread(char *file);
 ```
 
@@ -160,6 +174,7 @@ int fread(char *file);
 Returns 0 if no problems were found.
 
 ```c
+#Example
 myString.fread("myFile.txt");
 ```
 
@@ -173,12 +188,14 @@ _The value of the String was defined with the textual content of the file `"myFi
 Tool to remove the blanks to the left of the String.
 
 ```c
+#Example
 char * ltrim(void);
 ```
 
 Returns a pointer to the String after handling it.
 
 ```c
+#Example
 myString.set("  My    New   Text   ");
 myString.ltrim();
 ```
@@ -193,12 +210,14 @@ _Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&n
 Tool to remove the blanks to the right of the String.
 
 ```c
+#Example
 char * rtrim(void);
 ```
 
 Returns a pointer to the String after handling it.
 
 ```c
+#Example
 myString.set("  My    New   Text   ");
 myString.rtrim();
 ```
@@ -212,12 +231,14 @@ _Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&n
 Tool to remove the blanks to the right and left of the String.
 
 ```c
+#Example
 char * trim(void);
 ```
 
 Returns a pointer to the String after handling it.
 
 ```c
+#Example
 myString.set("  My    New   Text   ");
 myString.trim();
 ```
@@ -231,12 +252,14 @@ _Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&n
 Tool to remove excess blanks.
 
 ```c
+#Example
 char * clear(void);
 ```
 
 Returns a pointer to the String after handling it.
 
 ```c
+#Example
 myString.set("  My    New   Text   ");
 myString.clear();
 ```
@@ -250,6 +273,7 @@ _Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&n
 Tool to convert the String to lowercase (may have limitations).
 
 ```c
+#Example
 char * lower(void);
 ```
 
@@ -262,6 +286,7 @@ Returns a pointer to the String after handling it.
 Tool to convert the String to uppercase (may have limitations).
 
 ```c
+#Example
 char * upper(void);
 ```
 
@@ -274,12 +299,14 @@ Returns a pointer to the String after handling it.
 Tool that converts characters to lowercase, leaving only the first letter of each word in uppercase. (may have limitations).
 
 ```c
+#Example
 char * title(void);
 ```
 
 Returns a pointer to the String after handling it.
 
 ```c
+#Example
 myString.set("my TEXT!");
 myString.title();
 ```
@@ -293,11 +320,13 @@ _Converts the string `"my TEXT!"` to `"My Text!"`._
 Tool that informs the size of the String.
 
 ```c
+#Example
 unsigned long int len(void);
 ```
 Returns an integer that represents the number of characters
 
 ```c
+#Example
 myString.set("My text");
 myString.len();
 ```
@@ -311,6 +340,7 @@ _It will return the whole number 7._
 Tool that compares the value of the String with the given argument.
 
 ```c
+#Example
 int match(char *str);
 ```
 
@@ -319,6 +349,7 @@ int match(char *str);
 Returns 1 if the String is equal to the given argument or 0 otherwise.
 
 ```c
+#Example
 myString.set("Hello...");
 myString.match("hello...");
 ```
@@ -332,6 +363,7 @@ _It will return 0 since the String and the argument are not the same._
 Tool that returns the index of the first occurrence of the attribute informed in the String.
 
 ```c
+#Example
 unsigned long int index(char *str);
 ```
 
@@ -340,6 +372,7 @@ unsigned long int index(char *str);
 Returns an integer indicating the occurrence index or -1 if not found.
 
 ```c
+#Example
 myString.set("Hello...");
 myString.index("ll");
 ```
@@ -354,6 +387,7 @@ _Number 2 will return._
 Tool that replaces one part of the string with another.
 
 ```c
+#Example
 int replace(char *str1,char *str2);
 ```
 
@@ -363,6 +397,7 @@ int replace(char *str1,char *str2);
 Returns 0 if no problems were found.
 
 ```c
+#Example
 myString.set("Hello...");
 myString.index("ll", "LL");
 ```
