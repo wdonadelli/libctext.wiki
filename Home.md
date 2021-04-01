@@ -203,7 +203,7 @@ myString.set("  My    New   Text   ");
 myString.rtrim();
 ```
 
-_Change the String from `"  My    New   Text   "` to `"  My    New   Text"`._
+_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text"._
 
 <!--.........................................................................-->
 
@@ -222,7 +222,7 @@ myString.set("  My    New   Text   ");
 myString.trim();
 ```
 
-_Change the String from `"  My    New   Text   "` to `"My    New   Text"`._
+_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text"._
 
 <!--.........................................................................-->
 
@@ -241,7 +241,7 @@ myString.set("  My    New   Text   ");
 myString.clear();
 ```
 
-_Change the String from `"  My    New   Text   "` to `"My New Text"`._
+_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My New Text"._
 
 <!--.........................................................................-->
 

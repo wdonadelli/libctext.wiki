@@ -1,8 +1,6 @@
 #### Compilation (GCC)
 
-```sh
-gcc -c libctext.c
-```
+`gcc -c libctext.c`
 
 #### Versions
 
