@@ -183,7 +183,7 @@ myString.set("  My    New   Text   ");
 myString.ltrim();
 ```
 
-_Change the String from `"&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;"` to `"My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;"`._
+_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;"._
 
 
 <!--.........................................................................-->
