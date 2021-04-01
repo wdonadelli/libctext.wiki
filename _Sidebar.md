@@ -1,0 +1,22 @@
+# Menu
+
+- [](#Home)
+- [](#Builder)
+- [](#set)
+- [](#get)
+- [](#add)
+- [](#write)
+- [](#read)
+- [](#fwrite)
+- [](#fread)
+- [](#ltrim)
+- [](#rtrim)
+- [](#trim)
+- [](#clear)
+- [](#lower)
+- [](#upper)
+- [](#title)
+- [](#len)
+- [](#match)
+- [](#index)
+- [](#replace

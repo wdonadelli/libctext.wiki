@@ -276,33 +276,94 @@ char * title(void);
 Returns a pointer to the String after handling it.
 
 ```c
-myString.set("my TEXT!")
+myString.set("my TEXT!");
 myString.title();
 ```
 
 _Converts the string `"my TEXT!"` to `"My Text!"`._
 
+<!--.........................................................................-->
+
+### len
+
+Tool that informs the size of the String.
+
+```c
+unsigned long int len(void);
+```
+Returns an integer that represents the number of characters
+
+```c
+myString.set("My text");
+myString.len();
+```
+
+_It will return the whole number 7._
+
+<!--.........................................................................-->
+
+### match
+
+Tool that compares the value of the String with the given argument.
+
+```c
+int match(char *str);
+```
+
+- `str`: (required) Text to compare.
+
+Returns 1 if the String is equal to the given argument or 0 otherwise.
+
+```c
+myString.set("Hello...");
+myString.match("hello...");
+```
+
+_It will return 0 since the String and the argument are not the same._ 
+
+<!--.........................................................................-->
+
+### index
+
+Tool that returns the index of the first occurrence of the attribute informed in the String.
+
+```c
+unsigned long int index(char *str);
+```
+
+- `str`: (required) Text to be found.
+
+Returns an integer indicating the occurrence index or -1 if not found.
+
+```c
+myString.set("Hello...");
+myString.index("ll");
+```
+
+_Number 2 will return._ 
 
 
+<!--.........................................................................-->
 
+### replace
 
+Tool that replaces one part of the string with another.
 
+```c
+int replace(char *str1,char *str2);
+```
 
+- `str1`: (required) Text to be replaced.
+- `str2`: (required) Text that will replace the value entered.
 
+Returns 0 if no problems were found.
 
+```c
+myString.set("Hello...");
+myString.index("ll", "LL");
+```
 
-
-
-
-
-
-
-
-
-
-
-
-
+_It will return 0 and the new String value will be `"HeLLo..."`._ 
 
 <!--.........................................................................-->
 
@@ -312,14 +373,8 @@ _Converts the string `"my TEXT!"` to `"My Text!"`._
 
 ### Source Code
 
-- [libcsrequest.h](https://wdonadelli.github.io/libcsrequest/libcsrequest.h)
-- [libcsrequest.c](https://wdonadelli.github.io/libcsrequest/libcsrequest.c)
-
-<!--.........................................................................-->
-
-### Package
-
-- *libsqlite3-dev* package or equivalent.
+- [libctext.h](https://wdonadelli.github.io/libctext/libctext.h)
+- [libctext.c](https://wdonadelli.github.io/libctext/libctext.c)
 
 <!--.........................................................................-->
 
@@ -328,35 +383,18 @@ _Converts the string `"my TEXT!"` to `"My Text!"`._
 To compile the source code it is necessary to use the `-l sqlite3` flag.
 
 ```sh
-gcc -c libcsrequest.c -l sqlite3
+gcc -c libctext.c
 ```
 
 <!--.........................................................................-->
 
 ### Versions
 
-#<!--.........................................................................-->
+<!--.........................................................................-->
 
-### v1.0.0 (2020-05-14)
+### v0.0.0 (2021-04-04)
 
 - Initial release.
-
-#<!--.........................................................................-->
-
-### v1.1.0 (2020-05-16)
-
-- added "create" method
-- added "drop" method
-- added "replace" method
-
-#<!--.........................................................................-->
-
-### v1.2.0 (2020-05-21)
-
-- added "free" method
-- improvement of the allocated memory release system
-- changed the return of the "info" method (from "" to NULL)
-- fixed sql display error in terminal
 
 <!--.........................................................................-->
 
