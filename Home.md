@@ -67,10 +67,10 @@ char * get(void);
 Returns a pointer to the defined String.
 
 ```c
+//Example:
 printf(">> %s <<\n", myString.get());
+//The String pointer was passed to the printf function.
 ```
-
-_The String pointer was passed to the printf function._
 
 <!--.........................................................................-->
 
@@ -87,11 +87,11 @@ char * add(char *str);
 Returns a pointer to the new string.
 
 ```c
+//Example:
 myString.set("My text");
 myString.add(" is beautiful!");
+//The new value of the String went from "My text" to "My text is beautiful!".
 ```
-
-_The new value of the String went from `"My text"` to `"My text is beautiful!"`._
 
 <!--.........................................................................-->
 
@@ -120,10 +120,10 @@ int read(char *msg);
 Returns 0 if no problems were found.
 
 ```c
+//Example:
 myString.read("Enter a new String: ");
+//The phrase "Enter a new String:" will be displayed on standard output and will wait for user input.
 ```
-
-_The phrase `"Enter a new String:"` will be displayed on standard output and will wait for user input._
 
 <!--.........................................................................-->
 
@@ -140,11 +140,11 @@ int fwrite(char *file);
 Returns 0 if no problems were found.
 
 ```c
+//Example:
 myString.set("Hello...");
 myString.fwrite("myFile.txt");
+//The contents of the text file "myFile.txt" will be set to the value "Hello...".
 ```
-
-_The contents of the text file `"myFile.txt"` will be set to the value `"Hello..."`._ 
 
 <!--.........................................................................-->
 
@@ -161,11 +161,10 @@ int fread(char *file);
 Returns 0 if no problems were found.
 
 ```c
+//Example:
 myString.fread("myFile.txt");
+//The value of the String was defined with the textual content of the file "myFile.txt".
 ```
-
-_The value of the String was defined with the textual content of the file `"myFile.txt"`._
-
 
 <!--.........................................................................-->
 
@@ -180,12 +179,11 @@ char * ltrim(void);
 Returns a pointer to the String after handling it.
 
 ```c
+//Example:
 myString.set("  My    New   Text   ");
 myString.ltrim();
+//Change the String from "  My    New   Text   " to "My    New   Text   ".
 ```
-
-_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;"._
-
 
 <!--.........................................................................-->
 
@@ -200,11 +198,11 @@ char * rtrim(void);
 Returns a pointer to the String after handling it.
 
 ```c
+//Example:
 myString.set("  My    New   Text   ");
 myString.rtrim();
+//Change the String from "  My    New   Text   " to "  My    New   Text".
 ```
-
-_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text"._
 
 <!--.........................................................................-->
 
@@ -219,11 +217,11 @@ char * trim(void);
 Returns a pointer to the String after handling it.
 
 ```c
+//Example:
 myString.set("  My    New   Text   ");
 myString.trim();
+//Change the String from "  My    New   Text   " to "My    New   Text".
 ```
-
-_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text"._
 
 <!--.........................................................................-->
 
@@ -238,11 +236,11 @@ char * clear(void);
 Returns a pointer to the String after handling it.
 
 ```c
+//Example:
 myString.set("  My    New   Text   ");
 myString.clear();
+//Change the String from "  My    New   Text   " to "My New Text".
 ```
-
-_Change the String from "&nbsp;&nbsp;My&nbsp;&nbsp;&nbsp;&nbsp;New&nbsp;&nbsp;&nbsp;Text&nbsp;&nbsp;&nbsp;" to "My New Text"._
 
 <!--.........................................................................-->
 
@@ -281,11 +279,11 @@ char * title(void);
 Returns a pointer to the String after handling it.
 
 ```c
+//Example:
 myString.set("my TEXT!");
 myString.title();
+//Converts the string "my TEXT!" to "My Text!".
 ```
-
-_Converts the string `"my TEXT!"` to `"My Text!"`._
 
 <!--.........................................................................-->
 
@@ -299,11 +297,11 @@ unsigned long int len(void);
 Returns an integer that represents the number of characters
 
 ```c
+//Example:
 myString.set("My text");
 myString.len();
+//It will return the whole number 7.
 ```
-
-_It will return the whole number 7._
 
 <!--.........................................................................-->
 
@@ -320,11 +318,11 @@ int match(char *str);
 Returns 1 if the String is equal to the given argument or 0 otherwise.
 
 ```c
+//Example:
 myString.set("Hello...");
 myString.match("hello...");
+//It will return 0 since the String and the argument are not the same.
 ```
-
-_It will return 0 since the String and the argument are not the same._ 
 
 <!--.........................................................................-->
 
@@ -341,12 +339,11 @@ unsigned long int index(char *str);
 Returns an integer indicating the occurrence index or -1 if not found.
 
 ```c
+//Example:
 myString.set("Hello...");
 myString.index("ll");
+//Number 2 will return.
 ```
-
-_Number 2 will return._ 
-
 
 <!--.........................................................................-->
 
@@ -364,9 +361,8 @@ int replace(char *str1,char *str2);
 Returns 0 if no problems were found.
 
 ```c
+//Example:
 myString.set("Hello...");
 myString.index("ll", "LL");
+It will return 0 and the new String value will be "HeLLo...".
 ```
-
-_It will return 0 and the new String value will be `"HeLLo..."`._ 
-
