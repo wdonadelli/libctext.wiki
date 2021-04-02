@@ -364,5 +364,5 @@ Returns 0 if no problems were found.
 //Example:
 myString.set("Hello...");
 myString.index("ll", "LL");
-It will return 0 and the new String value will be "HeLLo...".
+//It will return 0 and the new String value will be "HeLLo...".
 ```
