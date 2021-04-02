@@ -1,4 +1,4 @@
-# Text manipulation library - cText
+# Text Manipulation Library - cText
 
 **cText** is a library written in C language with a focus on text manipulation (strings) using methods whose use is similar to object-oriented programming using structures.
 
