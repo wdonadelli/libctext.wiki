@@ -295,7 +295,7 @@ myString.title();
 Tool that informs the size of the String.
 
 ```c
-unsigned long int len(void);
+long int len(void);
 ```
 Returns an integer that represents the number of characters
 
@@ -334,7 +334,7 @@ myString.match("hello...");
 Tool that returns the index of the first occurrence of the attribute informed in the String.
 
 ```c
-unsigned long int index(char *str);
+long int index(char *str);
 ```
 
 - `str`: (required) Text to be found.
